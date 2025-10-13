@@ -212,6 +212,7 @@ if __name__ == "__main__":
     assert result == [2, 4, 6], "Failed!"
     print("✓ Passed\n")
 
+
     # Test square_numbers
     print("Test 3: square_numbers([1, 2, 3, 4])")
     result = square_numbers([1, 2, 3, 4])
